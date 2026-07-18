@@ -1,16 +1,35 @@
-## Hi there 👋
+# Leonardo de Paula Oliveira
 
-<!--
-**Leobol236/Leobol236** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante e estou em transição para a área de desenvolvimento de software. Atualmente estudo desenvolvimento web e utilizo o GitHub para publicar projetos, acompanhar minha evolução e colocar em prática os conhecimentos que adquiro.
 
-Here are some ideas to get you started:
+Meu objetivo é conquistar uma oportunidade de estágio, onde eu possa aprender com uma equipe experiente e contribuir com soluções reais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+- HTML
+- CSS
+- JavaScript (conhecimento básico)
+- Git
+- GitHub
+
+## Atualmente estudando
+
+- JavaScript
+- Lógica de programação
+- Desenvolvimento de aplicações web
+- Boas práticas de desenvolvimento
+
+## Projetos
+
+Os repositórios deste perfil representam minha evolução como desenvolvedor. Sempre que possível, procuro desenvolver projetos completos, documentados e organizados, buscando aplicar conceitos utilizados no mercado.
+
+## Objetivos
+
+- Evoluir como desenvolvedor Front-end.
+- Aprender React e Node.js.
+- Desenvolver aplicações cada vez mais completas.
+- Ingressar na área de tecnologia como estagiário.
+
+## Contato
+
+- E-mail: (leonardodepaulaoiveira@gmail.com)
